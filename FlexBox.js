@@ -15,3 +15,9 @@ function renderizar() {
         contenedor.appendChild(div);
     })
 } 
+boton.addEventListener('click', () => {
+    elementos.reverse();
+    renderizar();
+});
+
+renderizar();
