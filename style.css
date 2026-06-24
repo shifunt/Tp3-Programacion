@@ -1,0 +1,36 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header, footer {
+    background-color: #d42121;
+    padding: 1rem;
+    text-align: center;
+}
+
+
+
+
+#contenedor-flex {
+    display: flex;          
+    flex-wrap: wrap;        
+    gap: 15px;              
+    justify-content: center;
+    padding: 20px;
+}
+
+#contenedor-flex div {
+    background-color: #007bff;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 100px;           
+}
+
+
+section {
+    text-align: center;
+    margin: 20px;
+}
