@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Personas</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
@@ -11,20 +12,31 @@
         <nav>
         <a href="index.html"> Inicio</a>
         <a href="FlexBox.html"> Ejercicio1</a>
+        <a href="react.html">Ejercio3</a>
         
         </nav>
     </header>
 
     <main>
         <section>
-            <form id="form-persona">
-                <input type="text" id="nombre" placeholder="Nombre" required>
-                <input type="text" id="apellido" placeholder="Apellido" required>
-                <input type="number" id="edad" placeholder="Edad" required>
-                <input type="number" id="altura" placeholder="Altura (cm)" required>
-                <input type="number" id="peso" placeholder="Peso (kg)" required>
-                <button type="submit">Agregar</button>
-            </form>
+           <form id="form-persona">
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" placeholder="Nombre" required>
+
+    <label for="apellido">Apellido:</label>
+    <input type="text" id="apellido" placeholder="Apellido" required>
+
+    <label for="edad">Edad:</label>
+    <input type="number" id="edad" placeholder="Edad" required>
+
+    <label for="altura">Altura (cm):</label>
+    <input type="number" id="altura" placeholder="Altura (cm)" required>
+
+    <label for="peso">Peso (kg):</label>
+    <input type="number" id="peso" placeholder="Peso (kg)" required>
+
+    <button type="submit">Agregar</button>
+</form>
         </section>
 
         <section>
