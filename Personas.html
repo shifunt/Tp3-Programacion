@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>Gestión de Personas</h1>
+        <nav><a href="index.html">Volver al inicio</a></nav>
+    </header>
+
+    <main>
+        <section>
+            <form id="form-persona">
+                <input type="text" id="nombre" placeholder="Nombre" required>
+                <input type="text" id="apellido" placeholder="Apellido" required>
+                <input type="number" id="edad" placeholder="Edad" required>
+                <input type="number" id="altura" placeholder="Altura (cm)" required>
+                <input type="number" id="peso" placeholder="Peso (kg)" required>
+                <button type="submit">Agregar</button>
+            </form>
+        </section>
+
+        <section>
+            <table id="tabla-personas">
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Apellido</th>
+                        <th>Edad</th>
+                        <th>Altura</th>
+                        <th>Peso</th>
+                        <th>IMC</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+                <tbody id="cuerpo-tabla">
+                    </tbody>
+            </table>
+        </section>
+    </main>
+</body>
+</html>
